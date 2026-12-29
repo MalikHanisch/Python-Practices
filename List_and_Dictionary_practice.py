@@ -91,10 +91,11 @@ def addentry():
         print("Failed to add book")
 
 
-"""
 def giveread():
+    for n in books :
+        if n.get("Read") :
+            print("Id:", n.get("id"), "Title:", n.get("Title"), "Year:", n.get("Year"), "Pages:", n.get("Pages"))
 
-def sumentries():
 
-"""
-main()
+
+
