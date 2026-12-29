@@ -98,4 +98,9 @@ def giveread():
 
 
 
+def sumentries():
+    temp = 0
+    for n in books : 
+        temp += 1
+    print("Currently" + temp + "Books are entered into the Database" )
 
