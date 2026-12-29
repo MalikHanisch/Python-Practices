@@ -8,6 +8,9 @@ books = [
 
 def main():
     while True:
+        print("")
+        print("-Book Database-")
+        print("")
         print("Please input the number of the corresponding function you'd like to use")
         print("")
         print("1: Print all Books")
@@ -104,3 +107,7 @@ def sumentries():
         temp += 1
     print("Currently" + temp + "Books are entered into the Database" )
 
+
+
+
+main()
