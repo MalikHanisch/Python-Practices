@@ -18,7 +18,7 @@ def main():
         print("6: End Program")
         print("")
         while True:
-            inp = input("Please input a Number from 1 - 6")
+            inp = input("Please input a Number from 1 - 6: ")
             if inp.isdigit() and 0 < int(inp) < 6:
                 inp = int(inp)
                 break
@@ -33,7 +33,6 @@ def main():
         elif inp == 4:
             giveread()
         elif inp == 5:
-        
             sumentries()
         elif inp == 6:
             break
@@ -98,5 +97,4 @@ def giveread():
 def sumentries():
 
 """
-
-addentry()
+main()
