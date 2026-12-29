@@ -38,7 +38,7 @@ def main():
         elif inp == 5:
             sumentries()
         elif inp == 6:
-            break
+            False
 
 
 def printall():
